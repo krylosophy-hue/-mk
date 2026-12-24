@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Фавикон — эмблема АО «Москоллектор». /-mk/ подставляется Vite
+         (/-mk/ на GitHub Pages, / на корневом домене) — пути верны на обоих. -->
+    <link rel="icon" href="/-mk/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/-mk/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/-mk/favicon-16x16.png" />
+    <link rel="apple-touch-icon" href="/-mk/apple-touch-icon.png" />
+    <meta name="theme-color" content="#0a1628" />
+
+    <!-- ИБ-заголовки безопасности (через meta http-equiv, т.к. GitHub Pages не позволяет настраивать заголовки) -->
+    <!-- Content Security Policy — упрощённая, не мешает встроенному PDF-вьюверу браузера -->
+    <meta http-equiv="Content-Security-Policy" content="
+      default-src 'self' data: blob:;
+      script-src 'self' 'unsafe-inline';
+      style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+      font-src 'self' https://fonts.gstatic.com data:;
+      img-src 'self' data: https: blob:;
+      media-src 'self' https: blob:;
+      frame-src https://www.youtube.com https://www.youtube-nocookie.com https://youtube.com https://vk.com https://rutube.ru https://play.kinescope.io https://kinescope.io https://dzen.ru https://plvideo.ru https://yandex.ru https://yandex.com;
+      connect-src 'self' https://api.github.com https://*.githubusercontent.com https://dopusk.moscollector.ru;
+      object-src 'self';
+      base-uri 'self';
+      form-action 'self';
+      frame-ancestors 'none';
+    " />
+    <!-- Запрещаем встраивать сайт в чужие iframe (clickjacking) -->
+    <meta http-equiv="X-Frame-Options" content="DENY" />
+    <!-- Запрещаем браузеру угадывать MIME-тип файлов -->
+    <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+    <!-- Не утекаем реферер за пределы сайта -->
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <!-- Запрещаем доступ к мощным API без явного запроса -->
+    <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=(), usb=()" />
+
+    <title>АО «Москоллектор» — Эксплуатация коммуникационных коллекторов Москвы</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800&family=Source+Sans+3:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <script type="module" crossorigin src="/-mk/assets/index-PRe29UO8.js"></script>
+    <link rel="modulepreload" crossorigin href="/-mk/assets/vendor-react-DchuIsui.js">
+    <link rel="modulepreload" crossorigin href="/-mk/assets/vendor-radix-BsvDxTB_.js">
+    <link rel="modulepreload" crossorigin href="/-mk/assets/vendor-ui-D3K74TJk.js">
+    <link rel="stylesheet" crossorigin href="/-mk/assets/index-DkKD7-9T.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
